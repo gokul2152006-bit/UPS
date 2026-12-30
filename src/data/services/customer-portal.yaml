@@ -1,0 +1,10 @@
+service: Customer Portal
+type: Application
+# Derived from cross-referencing which services list "Customer Portal" as a consumer.
+dependencies:
+  - Auth Service
+  - Customer Service
+  - Order Service
+  - Product Catalog Service
+  - Cart Service
+consumers: []

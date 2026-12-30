@@ -1,0 +1,9 @@
+service: Invoice Service
+type: API
+dependencies:
+  - Order Service
+# TODO: `consumers` was cut off / illegible in the source photo of the hackathon
+# dataset doc. Left empty rather than guessed. Likely candidate based on the
+# component list is Operations Dashboard, but confirm against the real
+# hackathon-provided YAML files before relying on this for demo accuracy.
+consumers: []

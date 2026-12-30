@@ -1,0 +1,611 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.19.0
+2 info using node@v24.20.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Gokulnath rao H\UPS\.npmrc
+5 silly config load:file:C:\Users\Gokulnath rao H\.npmrc
+6 silly config load:file:C:\Users\Gokulnath rao H\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm ci
+8 verbose argv "ci" "--cache" ".npm-cache" "--prefer-online"
+9 verbose logfile logs-max:10 dir:C:\Users\Gokulnath rao H\UPS\.npm-cache\_logs\2026-12-29T04_55_20_789Z-
+10 verbose logfile C:\Users\Gokulnath rao H\UPS\.npm-cache\_logs\2026-12-29T04_55_20_789Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+14 silly idealTree buildDeps
+15 silly reify moves {}
+16 http fetch GET 200 https://registry.npmjs.org/npm 165ms
+17 silly audit bulk request {
+17 silly audit   '@babel/code-frame': [ '7.29.7' ],
+17 silly audit   '@babel/helper-validator-identifier': [ '7.29.7' ],
+17 silly audit   '@babel/runtime': [ '7.29.7' ],
+17 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+17 silly audit   '@jridgewell/remapping': [ '2.3.5' ],
+17 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+17 silly audit   '@jridgewell/sourcemap-codec': [ '1.6.0' ],
+17 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+17 silly audit   '@oxc-project/types': [ '0.147.0' ],
+17 silly audit   '@rolldown/binding-android-arm-eabi': [ '1.2.6' ],
+17 silly audit   '@rolldown/binding-android-arm64': [ '1.2.6' ],
+17 silly audit   '@rolldown/binding-darwin-arm64': [ '1.2.6' ],
+17 silly audit   '@rolldown/binding-darwin-x64': [ '1.2.6' ],
+17 silly audit   '@rolldown/binding-freebsd-x64': [ '1.2.6' ],
+17 silly audit   '@rolldown/binding-linux-arm-gnueabihf': [ '1.2.6' ],
+17 silly audit   '@rolldown/binding-linux-arm64-gnu': [ '1.2.6' ],
+17 silly audit   '@rolldown/binding-linux-arm64-musl': [ '1.2.6' ],
+17 silly audit   '@rolldown/binding-linux-ppc64-gnu': [ '1.2.6' ],
+17 silly audit   '@rolldown/binding-linux-s390x-gnu': [ '1.2.6' ],
+17 silly audit   '@rolldown/binding-linux-x64-gnu': [ '1.2.6' ],
+17 silly audit   '@rolldown/binding-linux-x64-musl': [ '1.2.6' ],
+17 silly audit   '@rolldown/binding-openharmony-arm64': [ '1.2.6' ],
+17 silly audit   '@rolldown/binding-win32-arm64-msvc': [ '1.2.6' ],
+17 silly audit   '@rolldown/binding-win32-x64-msvc': [ '1.2.6' ],
+17 silly audit   '@rolldown/pluginutils': [ '1.0.1' ],
+17 silly audit   '@standard-schema/spec': [ '1.1.0' ],
+17 silly audit   '@tailwindcss/node': [ '4.3.3' ],
+17 silly audit   '@tailwindcss/oxide': [ '4.3.3' ],
+17 silly audit   '@tailwindcss/oxide-android-arm64': [ '4.3.3' ],
+17 silly audit   '@tailwindcss/oxide-darwin-arm64': [ '4.3.3' ],
+17 silly audit   '@tailwindcss/oxide-darwin-x64': [ '4.3.3' ],
+17 silly audit   '@tailwindcss/oxide-freebsd-x64': [ '4.3.3' ],
+17 silly audit   '@tailwindcss/oxide-linux-arm-gnueabihf': [ '4.3.3' ],
+17 silly audit   '@tailwindcss/oxide-linux-arm64-gnu': [ '4.3.3' ],
+17 silly audit   '@tailwindcss/oxide-linux-arm64-musl': [ '4.3.3' ],
+17 silly audit   '@tailwindcss/oxide-linux-x64-gnu': [ '4.3.3' ],
+17 silly audit   '@tailwindcss/oxide-linux-x64-musl': [ '4.3.3' ],
+17 silly audit   '@tailwindcss/oxide-wasm32-wasi': [ '4.3.3' ],
+17 silly audit   '@tailwindcss/oxide-win32-arm64-msvc': [ '4.3.3' ],
+17 silly audit   '@tailwindcss/oxide-win32-x64-msvc': [ '4.3.3' ],
+17 silly audit   '@tailwindcss/vite': [ '4.3.3' ],
+17 silly audit   '@testing-library/dom': [ '10.4.1' ],
+17 silly audit   '@testing-library/react': [ '16.3.3' ],
+17 silly audit   '@testing-library/user-event': [ '14.6.6' ],
+17 silly audit   '@types/aria-query': [ '5.0.4' ],
+17 silly audit   '@types/chai': [ '5.2.3' ],
+17 silly audit   '@types/d3-color': [ '3.1.3' ],
+17 silly audit   '@types/d3-drag': [ '3.0.7' ],
+17 silly audit   '@types/d3-interpolate': [ '3.0.4' ],
+17 silly audit   '@types/d3-selection': [ '3.0.11' ],
+17 silly audit   '@types/d3-transition': [ '3.0.9' ],
+17 silly audit   '@types/d3-zoom': [ '3.0.8' ],
+17 silly audit   '@types/dagre': [ '0.7.54' ],
+17 silly audit   '@types/deep-eql': [ '4.0.2' ],
+17 silly audit   '@types/estree': [ '1.0.9' ],
+17 silly audit   '@types/node': [ '26.4.0' ],
+17 silly audit   '@types/react': [ '19.2.18' ],
+17 silly audit   '@types/react-dom': [ '19.2.5' ],
+17 silly audit   '@types/whatwg-mimetype': [ '3.0.2' ],
+17 silly audit   '@types/ws': [ '8.18.1' ],
+17 silly audit   '@typescript/typescript-aix-ppc64': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-darwin-arm64': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-darwin-x64': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-freebsd-arm64': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-freebsd-x64': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-linux-arm': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-linux-arm64': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-linux-loong64': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-linux-mips64el': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-linux-ppc64': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-linux-riscv64': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-linux-s390x': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-linux-x64': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-netbsd-arm64': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-netbsd-x64': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-openbsd-arm64': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-openbsd-x64': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-sunos-x64': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-win32-arm64': [ '7.0.2' ],
+17 silly audit   '@typescript/typescript-win32-x64': [ '7.0.2' ],
+17 silly audit   '@vitejs/plugin-react': [ '6.1.1' ],
+17 silly audit   '@vitest/expect': [ '4.1.11' ],
+17 silly audit   '@vitest/mocker': [ '4.1.11' ],
+17 silly audit   '@vitest/pretty-format': [ '4.1.11' ],
+17 silly audit   '@vitest/runner': [ '4.1.11' ],
+17 silly audit   '@vitest/snapshot': [ '4.1.11' ],
+17 silly audit   '@vitest/spy': [ '4.1.11' ],
+17 silly audit   '@vitest/utils': [ '4.1.11' ],
+17 silly audit   '@xyflow/react': [ '12.11.5' ],
+17 silly audit   zustand: [ '4.5.7', '5.0.15' ],
+17 silly audit   '@xyflow/system': [ '0.0.81' ],
+17 silly audit   'ansi-regex': [ '5.0.1' ],
+17 silly audit   'ansi-styles': [ '5.2.0' ],
+17 silly audit   argparse: [ '2.0.1' ],
+17 silly audit   'aria-query': [ '5.3.0' ],
+17 silly audit   'assertion-error': [ '2.0.1' ],
+17 silly audit   'buffer-image-size': [ '0.6.4' ],
+17 silly audit   chai: [ '6.2.2' ],
+17 silly audit   classcat: [ '5.0.5' ],
+17 silly audit   'convert-source-map': [ '2.0.0' ],
+17 silly audit   csstype: [ '3.2.3' ],
+17 silly audit   'd3-color': [ '3.1.0' ],
+17 silly audit   'd3-dispatch': [ '3.0.1' ],
+17 silly audit   'd3-drag': [ '3.0.0' ],
+17 silly audit   'd3-ease': [ '3.0.1' ],
+17 silly audit   'd3-interpolate': [ '3.0.1' ],
+17 silly audit   'd3-selection': [ '3.0.0' ],
+17 silly audit   'd3-timer': [ '3.0.1' ],
+17 silly audit   'd3-transition': [ '3.0.1' ],
+17 silly audit   'd3-zoom': [ '3.0.0' ],
+17 silly audit   dagre: [ '0.8.5' ],
+17 silly audit   dequal: [ '2.0.3' ],
+17 silly audit   'detect-libc': [ '2.1.2' ],
+17 silly audit   'dom-accessibility-api': [ '0.5.16' ],
+17 silly audit   'enhanced-resolve': [ '5.24.5' ],
+17 silly audit   entities: [ '7.0.1' ],
+17 silly audit   'es-module-lexer': [ '2.3.2' ],
+17 silly audit   'estree-walker': [ '3.0.3' ],
+17 silly audit   'expect-type': [ '1.4.0' ],
+17 silly audit   fdir: [ '6.5.0' ],
+17 silly audit   fsevents: [ '2.3.3' ],
+17 silly audit   'graceful-fs': [ '4.2.11' ],
+17 silly audit   graphlib: [ '2.1.8' ],
+17 silly audit   'happy-dom': [ '20.11.12' ],
+17 silly audit   jiti: [ '2.7.0' ],
+17 silly audit   'js-tokens': [ '4.0.0' ],
+17 silly audit   'js-yaml': [ '5.4.1' ],
+17 silly audit   lightningcss: [ '1.32.0', '1.33.0' ],
+17 silly audit   'lightningcss-android-arm64': [ '1.32.0', '1.33.0' ],
+17 silly audit   'lightningcss-darwin-arm64': [ '1.32.0', '1.33.0' ],
+17 silly audit   'lightningcss-darwin-x64': [ '1.32.0', '1.33.0' ],
+17 silly audit   'lightningcss-freebsd-x64': [ '1.32.0', '1.33.0' ],
+17 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.32.0', '1.33.0' ],
+17 silly audit   'lightningcss-linux-arm64-gnu': [ '1.32.0', '1.33.0' ],
+17 silly audit   'lightningcss-linux-arm64-musl': [ '1.32.0', '1.33.0' ],
+17 silly audit   'lightningcss-linux-x64-gnu': [ '1.32.0', '1.33.0' ],
+17 silly audit   'lightningcss-linux-x64-musl': [ '1.32.0', '1.33.0' ],
+17 silly audit   'lightningcss-win32-arm64-msvc': [ '1.32.0', '1.33.0' ],
+17 silly audit   'lightningcss-win32-x64-msvc': [ '1.32.0', '1.33.0' ],
+17 silly audit   lodash: [ '4.18.1' ],
+17 silly audit   'lz-string': [ '1.5.0' ],
+17 silly audit   'magic-string': [ '0.30.21' ],
+17 silly audit   nanoid: [ '3.3.18' ],
+17 silly audit   obug: [ '2.1.4' ],
+17 silly audit   pathe: [ '2.0.3' ],
+17 silly audit   picocolors: [ '1.1.1' ],
+17 silly audit   picomatch: [ '4.0.7' ],
+17 silly audit   postcss: [ '8.5.26' ],
+17 silly audit   'pretty-format': [ '27.5.1' ],
+17 silly audit   react: [ '19.2.8' ],
+17 silly audit   'react-dom': [ '19.2.8' ],
+17 silly audit   'react-is': [ '17.0.2' ],
+17 silly audit   rolldown: [ '1.2.6' ],
+17 silly audit   scheduler: [ '0.27.0' ],
+17 silly audit   siginfo: [ '2.0.0' ],
+17 silly audit   'source-map-js': [ '1.2.1' ],
+17 silly audit   stackback: [ '0.0.2' ],
+17 silly audit   'std-env': [ '4.2.0' ],
+17 silly audit   tailwindcss: [ '4.3.3' ],
+17 silly audit   tapable: [ '2.3.3' ],
+17 silly audit   tinybench: [ '2.9.0' ],
+17 silly audit   tinyexec: [ '1.3.0' ],
+17 silly audit   tinyglobby: [ '0.2.17' ],
+17 silly audit   tinyrainbow: [ '3.1.1' ],
+17 silly audit   typescript: [ '7.0.2' ],
+17 silly audit   'undici-types': [ '8.3.0' ],
+17 silly audit   'use-sync-external-store': [ '1.6.0' ],
+17 silly audit   vite: [ '8.2.2' ],
+17 silly audit   vitest: [ '4.1.11' ],
+17 silly audit   'whatwg-mimetype': [ '3.0.0' ],
+17 silly audit   'why-is-node-running': [ '2.3.0' ],
+17 silly audit   ws: [ '8.21.3' ]
+17 silly audit }
+18 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 313ms
+19 silly audit report {
+19 silly audit report   '@vitest/mocker': [
+19 silly audit report     {
+19 silly audit report       id: 1242767,
+19 silly audit report       url: 'https://github.com/advisories/GHSA-qxg6-89mg-rqv8',
+19 silly audit report       title: 'Vitest: Code injection via unauthenticated manual mock registration',
+19 silly audit report       severity: 'moderate',
+19 silly audit report       vulnerable_versions: '>=2.1.0-beta.7 <4.1.12',
+19 silly audit report       cwe: [Array],
+19 silly audit report       cvss: [Object]
+19 silly audit report     },
+19 silly audit report     {
+19 silly audit report       id: 1242769,
+19 silly audit report       url: 'https://github.com/advisories/GHSA-xp26-3454-mjgp',
+19 silly audit report       title: 'Vitest: Windows backslash traversal bypasses the @vitest/mocker redirect allowlist fix',
+19 silly audit report       severity: 'moderate',
+19 silly audit report       vulnerable_versions: '>=4.1.11 <4.1.12',
+19 silly audit report       cwe: [Array],
+19 silly audit report       cvss: [Object]
+19 silly audit report     }
+19 silly audit report   ],
+19 silly audit report   'happy-dom': [
+19 silly audit report     {
+19 silly audit report       id: 1243658,
+19 silly audit report       url: 'https://github.com/advisories/GHSA-5fpq-26gf-qwcr',
+19 silly audit report       title: 'Happy DOM has cookie scope forgery: no DNS-label boundary on Domain= matching , attacker origin sets victim cookies',
+19 silly audit report       severity: 'moderate',
+19 silly audit report       vulnerable_versions: '<=20.14.5',
+19 silly audit report       cwe: [Array],
+19 silly audit report       cvss: [Object]
+19 silly audit report     },
+19 silly audit report     {
+19 silly audit report       id: 1243084,
+19 silly audit report       url: 'https://github.com/advisories/GHSA-834v-8h66-3h79',
+19 silly audit report       title: 'Happy DOM: Incomplete fix for CVE-2026-33943: unsanitized import alias leads to host code execution',
+19 silly audit report       severity: 'high',
+19 silly audit report       vulnerable_versions: '>=17.0.0 <=21.0.3',
+19 silly audit report       cwe: [Array],
+19 silly audit report       cvss: [Object]
+19 silly audit report     },
+19 silly audit report     {
+19 silly audit report       id: 1243623,
+19 silly audit report       url: 'https://github.com/advisories/GHSA-c8p4-j97h-3vg8',
+19 silly audit report       title: 'Happy DOM: SSRF via iframe and link stylesheet when parsing untrusted HTML',
+19 silly audit report       severity: 'high',
+19 silly audit report       vulnerable_versions: '<=20.14.6',
+19 silly audit report       cwe: [Array],
+19 silly audit report       cvss: [Object]
+19 silly audit report     }
+19 silly audit report   ],
+19 silly audit report   'source-map-js': [
+19 silly audit report     {
+19 silly audit report       id: 1241209,
+19 silly audit report       url: 'https://github.com/advisories/GHSA-68fv-2mgg-jv7q',
+19 silly audit report       title: 'source-map-js allows event-loop denial of service through indexed source-map section offsets',
+19 silly audit report       severity: 'high',
+19 silly audit report       vulnerable_versions: '>=1.0.0 <1.2.2',
+19 silly audit report       cwe: [Array],
+19 silly audit report       cvss: [Object]
+19 silly audit report     }
+19 silly audit report   ],
+19 silly audit report   vite: [
+19 silly audit report     {
+19 silly audit report       id: 1242727,
+19 silly audit report       url: 'https://github.com/advisories/GHSA-9jrq-w75r-8gcw',
+19 silly audit report       title: 'Vite: Cross origin script execution through Vite custom middleware',
+19 silly audit report       severity: 'low',
+19 silly audit report       vulnerable_versions: '>=8.2.0 <=8.2.3',
+19 silly audit report       cwe: [Array],
+19 silly audit report       cvss: [Object]
+19 silly audit report     },
+19 silly audit report     {
+19 silly audit report       id: 1242733,
+19 silly audit report       url: 'https://github.com/advisories/GHSA-rq7h-c2jc-7f22',
+19 silly audit report       title: 'Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine',
+19 silly audit report       severity: 'moderate',
+19 silly audit report       vulnerable_versions: '>=8.2.0 <=8.2.3',
+19 silly audit report       cwe: [Array],
+19 silly audit report       cvss: [Object]
+19 silly audit report     },
+19 silly audit report     {
+19 silly audit report       id: 1242625,
+19 silly audit report       url: 'https://github.com/advisories/GHSA-698v-4r3x-3vcv',
+19 silly audit report       title: 'launch-editor: escapeCmdArgs() omits % escaping on Windows',
+19 silly audit report       severity: 'moderate',
+19 silly audit report       vulnerable_versions: '>=8.2.0 <=8.2.3',
+19 silly audit report       cwe: [Array],
+19 silly audit report       cvss: [Object]
+19 silly audit report     },
+19 silly audit report     {
+19 silly audit report       id: 1242654,
+19 silly audit report       url: 'https://github.com/advisories/GHSA-r825-w8mm-5pxw',
+19 silly audit report       title: 'launch-editor: Editor CLI flag misinterpretation causing arbitrary command execution for some editors',
+19 silly audit report       severity: 'moderate',
+19 silly audit report       vulnerable_versions: '>=8.2.0 <=8.2.3',
+19 silly audit report       cwe: [Array],
+19 silly audit report       cvss: [Object]
+19 silly audit report     },
+19 silly audit report     {
+19 silly audit report       id: 1242661,
+19 silly audit report       url: 'https://github.com/advisories/GHSA-587h-7wmj-h5pm',
+19 silly audit report       title: 'launch-editor: `fs.existsSync()` existence check can be bypassed on Windows',
+19 silly audit report       severity: 'high',
+19 silly audit report       vulnerable_versions: '>=8.2.0 <=8.2.3',
+19 silly audit report       cwe: [Array],
+19 silly audit report       cvss: [Object]
+19 silly audit report     },
+19 silly audit report     {
+19 silly audit report       id: 1242736,
+19 silly audit report       url: 'https://github.com/advisories/GHSA-vfpm-58rq-9qcg',
+19 silly audit report       title: 'Vite: First 4 bytes of files outside of `server.fs` setting is exposed by `?vite-wasm-instance`',
+19 silly audit report       severity: 'moderate',
+19 silly audit report       vulnerable_versions: '>=8.2.0 <=8.2.3',
+19 silly audit report       cwe: [Array],
+19 silly audit report       cvss: [Object]
+19 silly audit report     },
+19 silly audit report     {
+19 silly audit report       id: 1253289,
+19 silly audit report       url: 'https://github.com/advisories/GHSA-p4f5-76q4-ffq7',
+19 silly audit report       title: 'Vite: Network-exposed development server permits remote code execution',
+19 silly audit report       severity: 'critical',
+19 silly audit report       vulnerable_versions: '>=8.2.0 <8.2.5',
+19 silly audit report       cwe: [Array],
+19 silly audit report       cvss: [Object]
+19 silly audit report     }
+19 silly audit report   ],
+19 silly audit report   ws: [
+19 silly audit report     {
+19 silly audit report       id: 1251030,
+19 silly audit report       url: 'https://github.com/advisories/GHSA-37g9-w4hg-h9qr',
+19 silly audit report       title: 'ws: Memory exhaustion DoS via unbounded automatic pong responses',
+19 silly audit report       severity: 'high',
+19 silly audit report       vulnerable_versions: '>=8.0.0 <8.23.0',
+19 silly audit report       cwe: [Array],
+19 silly audit report       cvss: [Object]
+19 silly audit report     }
+19 silly audit report   ]
+19 silly audit report }
+20 silly packumentCache corgi:https://registry.npmjs.org/@vitest%2fmocker cache-miss
+21 silly packumentCache corgi:https://registry.npmjs.org/happy-dom cache-miss
+22 silly packumentCache corgi:https://registry.npmjs.org/source-map-js cache-miss
+23 silly packumentCache corgi:https://registry.npmjs.org/vite cache-miss
+24 silly packumentCache corgi:https://registry.npmjs.org/ws cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz 950ms (cache miss)
+26 http fetch GET 200 https://registry.npmjs.org/tinyrainbow/-/tinyrainbow-3.1.1.tgz 1026ms (cache miss)
+27 http fetch GET 200 https://registry.npmjs.org/d3-ease/-/d3-ease-3.0.1.tgz 1064ms (cache miss)
+28 http fetch GET 200 https://registry.npmjs.org/d3-drag/-/d3-drag-3.0.0.tgz 1065ms (cache miss)
+29 http fetch GET 200 https://registry.npmjs.org/d3-dispatch/-/d3-dispatch-3.0.1.tgz 1067ms (cache miss)
+30 http fetch GET 200 https://registry.npmjs.org/ansi-styles/-/ansi-styles-5.2.0.tgz 1066ms (cache miss)
+31 http fetch GET 200 https://registry.npmjs.org/siginfo/-/siginfo-2.0.0.tgz 1086ms (cache miss)
+32 http fetch GET 200 https://registry.npmjs.org/stackback/-/stackback-0.0.2.tgz 1088ms (cache miss)
+33 http fetch GET 200 https://registry.npmjs.org/convert-source-map/-/convert-source-map-2.0.0.tgz 1087ms (cache miss)
+34 http fetch GET 200 https://registry.npmjs.org/buffer-image-size/-/buffer-image-size-0.6.4.tgz 1091ms (cache miss)
+35 http fetch GET 200 https://registry.npmjs.org/classcat/-/classcat-5.0.5.tgz 1092ms (cache miss)
+36 http fetch GET 200 https://registry.npmjs.org/assertion-error/-/assertion-error-2.0.1.tgz 1093ms (cache miss)
+37 http fetch GET 200 https://registry.npmjs.org/@vitest/pretty-format/-/pretty-format-4.1.11.tgz 1147ms (cache miss)
+38 http fetch GET 200 https://registry.npmjs.org/ansi-regex/-/ansi-regex-5.0.1.tgz 1149ms (cache miss)
+39 http fetch GET 200 https://registry.npmjs.org/@types/deep-eql/-/deep-eql-4.0.2.tgz 1151ms (cache miss)
+40 http fetch GET 200 https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz 1179ms (cache miss)
+41 http fetch GET 200 https://registry.npmjs.org/@types/ws/-/ws-8.18.1.tgz 1179ms (cache miss)
+42 http fetch GET 200 https://registry.npmjs.org/@types/whatwg-mimetype/-/whatwg-mimetype-3.0.2.tgz 1178ms (cache miss)
+43 http fetch GET 200 https://registry.npmjs.org/@types/d3-transition/-/d3-transition-3.0.9.tgz 1179ms (cache miss)
+44 http fetch GET 200 https://registry.npmjs.org/@types/react-dom/-/react-dom-19.2.5.tgz 1183ms (cache miss)
+45 http fetch GET 200 https://registry.npmjs.org/@types/estree/-/estree-1.0.9.tgz 1202ms (cache miss)
+46 http fetch GET 200 https://registry.npmjs.org/@types/dagre/-/dagre-0.7.54.tgz 1203ms (cache miss)
+47 http fetch GET 200 https://registry.npmjs.org/@types/d3-selection/-/d3-selection-3.0.11.tgz 1203ms (cache miss)
+48 http fetch GET 200 https://registry.npmjs.org/@types/d3-interpolate/-/d3-interpolate-3.0.4.tgz 1206ms (cache miss)
+49 http fetch GET 200 https://registry.npmjs.org/@types/d3-zoom/-/d3-zoom-3.0.8.tgz 1239ms (cache miss)
+50 http fetch GET 200 https://registry.npmjs.org/@types/d3-color/-/d3-color-3.1.3.tgz 1240ms (cache miss)
+51 http fetch GET 200 https://registry.npmjs.org/@types/aria-query/-/aria-query-5.0.4.tgz 1240ms (cache miss)
+52 http fetch GET 200 https://registry.npmjs.org/@tailwindcss/vite/-/vite-4.3.3.tgz 1241ms (cache miss)
+53 http fetch GET 200 https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz 1254ms (cache miss)
+54 http fetch GET 200 https://registry.npmjs.org/std-env/-/std-env-4.2.0.tgz 1272ms (cache miss)
+55 http fetch GET 200 https://registry.npmjs.org/why-is-node-running/-/why-is-node-running-2.3.0.tgz 1277ms (cache miss)
+56 http fetch GET 200 https://registry.npmjs.org/@types/d3-drag/-/d3-drag-3.0.7.tgz 1268ms (cache miss)
+57 http fetch GET 200 https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.3.3.tgz 1269ms (cache miss)
+58 http fetch GET 200 https://registry.npmjs.org/@standard-schema/spec/-/spec-1.1.0.tgz 1273ms (cache miss)
+59 http fetch GET 200 https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.1.tgz 1300ms (cache miss)
+60 http fetch GET 200 https://registry.npmjs.org/@oxc-project/types/-/types-0.147.0.tgz 1306ms (cache miss)
+61 http fetch GET 200 https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz 1337ms (cache miss)
+62 http fetch GET 200 https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz 1338ms (cache miss)
+63 http fetch GET 200 https://registry.npmjs.org/source-map-js 1103ms (cache miss)
+64 silly packumentCache corgi:https://registry.npmjs.org/source-map-js set size:undefined disposed:false
+65 http fetch GET 200 https://registry.npmjs.org/@types/chai/-/chai-5.2.3.tgz 1388ms (cache miss)
+66 http fetch GET 200 https://registry.npmjs.org/tinyexec/-/tinyexec-1.3.0.tgz 1417ms (cache miss)
+67 http fetch GET 200 https://registry.npmjs.org/@vitest/spy/-/spy-4.1.11.tgz 1413ms (cache miss)
+68 http fetch GET 200 https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.29.7.tgz 1422ms (cache miss)
+69 http fetch GET 200 https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 1470ms (cache miss)
+70 http fetch GET 200 https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz 1479ms (cache miss)
+71 http fetch GET 200 https://registry.npmjs.org/chai/-/chai-6.2.2.tgz 1484ms (cache miss)
+72 http fetch GET 200 https://registry.npmjs.org/@vitest/expect/-/expect-4.1.11.tgz 1522ms (cache miss)
+73 http fetch GET 200 https://registry.npmjs.org/react-is/-/react-is-17.0.2.tgz 1540ms (cache miss)
+74 http fetch GET 200 https://registry.npmjs.org/@vitest%2fmocker 1297ms (cache miss)
+75 silly packumentCache corgi:https://registry.npmjs.org/@vitest%2fmocker set size:undefined disposed:false
+76 http fetch GET 200 https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 1596ms (cache miss)
+77 http fetch GET 200 https://registry.npmjs.org/whatwg-mimetype/-/whatwg-mimetype-3.0.0.tgz 1615ms (cache miss)
+78 http fetch GET 200 https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz 1607ms (cache miss)
+79 http fetch GET 200 https://registry.npmjs.org/tinybench/-/tinybench-2.9.0.tgz 1658ms (cache miss)
+80 http fetch GET 200 https://registry.npmjs.org/ws 1411ms (cache miss)
+81 silly packumentCache corgi:https://registry.npmjs.org/ws set size:undefined disposed:false
+82 http fetch GET 200 https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-6.1.1.tgz 1669ms (cache miss)
+83 http fetch GET 200 https://registry.npmjs.org/obug/-/obug-2.1.4.tgz 1721ms (cache miss)
+84 http fetch GET 200 https://registry.npmjs.org/d3-timer/-/d3-timer-3.0.1.tgz 1813ms (cache miss)
+85 http fetch GET 200 https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz 1831ms (cache miss)
+86 http fetch GET 200 https://registry.npmjs.org/estree-walker/-/estree-walker-3.0.3.tgz 1838ms (cache miss)
+87 http fetch GET 200 https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.7.tgz 1827ms (cache miss)
+88 http fetch GET 200 https://registry.npmjs.org/d3-color/-/d3-color-3.1.0.tgz 1864ms (cache miss)
+89 http fetch GET 200 https://registry.npmjs.org/d3-zoom/-/d3-zoom-3.0.0.tgz 1913ms (cache miss)
+90 http fetch GET 200 https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-2.3.2.tgz 1969ms (cache miss)
+91 http fetch GET 200 https://registry.npmjs.org/@vitest/snapshot/-/snapshot-4.1.11.tgz 1968ms (cache miss)
+92 http fetch GET 200 https://registry.npmjs.org/@tailwindcss/node/-/node-4.3.3.tgz 1966ms (cache miss)
+93 http fetch GET 200 https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz 1988ms (cache miss)
+94 http fetch GET 200 https://registry.npmjs.org/scheduler/-/scheduler-0.27.0.tgz 2005ms (cache miss)
+95 http fetch GET 200 https://registry.npmjs.org/expect-type/-/expect-type-1.4.0.tgz 2029ms (cache miss)
+96 http fetch GET 200 https://registry.npmjs.org/@vitest/runner/-/runner-4.1.11.tgz 2033ms (cache miss)
+97 http fetch GET 200 https://registry.npmjs.org/pathe/-/pathe-2.0.3.tgz 2092ms (cache miss)
+98 http fetch GET 200 https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.6.0.tgz 2133ms (cache miss)
+99 http fetch GET 200 https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz 2148ms (cache miss)
+100 http fetch GET 200 https://registry.npmjs.org/lz-string/-/lz-string-1.5.0.tgz 2201ms (cache miss)
+101 http fetch GET 200 https://registry.npmjs.org/happy-dom 1963ms (cache miss)
+102 silly packumentCache corgi:https://registry.npmjs.org/happy-dom set size:undefined disposed:false
+103 http fetch GET 200 https://registry.npmjs.org/@types/react/-/react-19.2.18.tgz 2249ms (cache miss)
+104 http fetch GET 200 https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz 2264ms (cache miss)
+105 http fetch GET 200 https://registry.npmjs.org/lightningcss/-/lightningcss-1.32.0.tgz 2298ms (cache miss)
+106 http fetch GET 200 https://registry.npmjs.org/lightningcss/-/lightningcss-1.33.0.tgz 2325ms (cache miss)
+107 http fetch GET 200 https://registry.npmjs.org/tapable/-/tapable-2.3.3.tgz 2376ms (cache miss)
+108 http fetch GET 200 https://registry.npmjs.org/nanoid/-/nanoid-3.3.18.tgz 2381ms (cache miss)
+109 http fetch GET 200 https://registry.npmjs.org/ws/-/ws-8.21.3.tgz 2410ms (cache miss)
+110 http fetch GET 200 https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz 2415ms (cache miss)
+111 http fetch GET 200 https://registry.npmjs.org/react/-/react-19.2.8.tgz 2537ms (cache miss)
+112 http fetch GET 200 https://registry.npmjs.org/vite 2403ms (cache miss)
+113 silly packumentCache corgi:https://registry.npmjs.org/vite set size:undefined disposed:false
+114 http fetch GET 200 https://registry.npmjs.org/js-yaml/-/js-yaml-5.4.1.tgz 2761ms (cache miss)
+115 http fetch GET 200 https://registry.npmjs.org/d3-interpolate/-/d3-interpolate-3.0.1.tgz 2764ms (cache miss)
+116 http fetch GET 200 https://registry.npmjs.org/@testing-library/react/-/react-16.3.3.tgz 2758ms (cache miss)
+117 http fetch GET 200 https://registry.npmjs.org/@vitest/mocker/-/mocker-4.1.11.tgz 2789ms (cache miss)
+118 http fetch GET 200 https://registry.npmjs.org/pretty-format/-/pretty-format-27.5.1.tgz 2797ms (cache miss)
+119 http fetch GET 200 https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz 2810ms (cache miss)
+120 http fetch GET 200 https://registry.npmjs.org/jiti/-/jiti-2.7.0.tgz 2822ms (cache miss)
+121 http fetch GET 200 https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz 2825ms (cache miss)
+122 silly packumentCache corgi:https://registry.npmjs.org/vitest cache-miss
+123 http fetch GET 200 https://registry.npmjs.org/@vitest/utils/-/utils-4.1.11.tgz 2843ms (cache miss)
+124 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-8.3.0.tgz 2861ms (cache miss)
+125 http fetch GET 200 https://registry.npmjs.org/graphlib/-/graphlib-2.1.8.tgz 2907ms (cache miss)
+126 http fetch GET 200 https://registry.npmjs.org/@tailwindcss/oxide-win32-x64-msvc/-/oxide-win32-x64-msvc-4.3.3.tgz 3019ms (cache miss)
+127 http fetch GET 200 https://registry.npmjs.org/d3-transition/-/d3-transition-3.0.1.tgz 3052ms (cache miss)
+128 http fetch GET 200 https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.3.3.tgz 3059ms (cache miss)
+129 http fetch GET 200 https://registry.npmjs.org/zustand/-/zustand-5.0.15.tgz 3161ms (cache miss)
+130 http fetch GET 200 https://registry.npmjs.org/vitest 340ms (cache miss)
+131 silly packumentCache corgi:https://registry.npmjs.org/vitest set size:undefined disposed:false
+132 http fetch GET 200 https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz 3201ms (cache miss)
+133 http fetch GET 200 https://registry.npmjs.org/dagre/-/dagre-0.8.5.tgz 3240ms (cache miss)
+134 http fetch GET 200 https://registry.npmjs.org/postcss/-/postcss-8.5.26.tgz 3285ms (cache miss)
+135 silly packumentCache corgi:https://registry.npmjs.org/@tailwindcss%2fnode cache-miss
+136 silly packumentCache corgi:https://registry.npmjs.org/postcss cache-miss
+137 http fetch GET 200 https://registry.npmjs.org/postcss 128ms (cache miss)
+138 silly packumentCache corgi:https://registry.npmjs.org/postcss set size:undefined disposed:false
+139 http fetch GET 200 https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.24.5.tgz 3460ms (cache miss)
+140 http fetch GET 200 https://registry.npmjs.org/dom-accessibility-api/-/dom-accessibility-api-0.5.16.tgz 3484ms (cache miss)
+141 http fetch GET 200 https://registry.npmjs.org/d3-selection/-/d3-selection-3.0.0.tgz 3498ms (cache miss)
+142 http fetch GET 200 https://registry.npmjs.org/vite/-/vite-8.2.2.tgz 3533ms (cache miss)
+143 http fetch GET 200 https://registry.npmjs.org/rolldown/-/rolldown-1.2.6.tgz 3550ms (cache miss)
+144 http fetch GET 200 https://registry.npmjs.org/@tailwindcss%2fnode 227ms (cache miss)
+145 silly packumentCache corgi:https://registry.npmjs.org/@tailwindcss%2fnode set size:undefined disposed:false
+146 silly packumentCache corgi:https://registry.npmjs.org/@tailwindcss%2fvite cache-miss
+147 silly packumentCache corgi:https://registry.npmjs.org/@vitejs%2fplugin-react cache-miss
+148 http fetch GET 200 https://registry.npmjs.org/@testing-library/dom/-/dom-10.4.1.tgz 3745ms (cache miss)
+149 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fplugin-react 152ms (cache miss)
+150 silly packumentCache corgi:https://registry.npmjs.org/@vitejs%2fplugin-react set size:undefined disposed:false
+151 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-26.4.0.tgz 3985ms (cache miss)
+152 http fetch GET 200 https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.33.0.tgz 4038ms (cache miss)
+153 http fetch GET 200 https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.32.0.tgz 4082ms (cache miss)
+154 http fetch GET 200 https://registry.npmjs.org/@tailwindcss%2fvite 484ms (cache miss)
+155 silly packumentCache corgi:https://registry.npmjs.org/@tailwindcss%2fvite set size:undefined disposed:false
+156 http fetch GET 200 https://registry.npmjs.org/react-dom/-/react-dom-19.2.8.tgz 4264ms (cache miss)
+157 http fetch GET 200 https://registry.npmjs.org/vitest/-/vitest-4.1.11.tgz 4414ms (cache miss)
+158 http fetch GET 200 https://registry.npmjs.org/entities/-/entities-7.0.1.tgz 4414ms (cache miss)
+159 http fetch GET 200 https://registry.npmjs.org/zustand/-/zustand-4.5.7.tgz 4444ms (cache miss)
+160 http fetch GET 200 https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.2.6.tgz 4756ms (cache miss)
+161 http fetch GET 200 https://registry.npmjs.org/@babel/runtime/-/runtime-7.29.7.tgz 5026ms (cache miss)
+162 http fetch GET 200 https://registry.npmjs.org/aria-query/-/aria-query-5.3.0.tgz 5061ms (cache miss)
+163 http fetch GET 200 https://registry.npmjs.org/@xyflow/system/-/system-0.0.81.tgz 5138ms (cache miss)
+164 http fetch GET 200 https://registry.npmjs.org/@typescript/typescript-win32-x64/-/typescript-win32-x64-7.0.2.tgz 5448ms (cache miss)
+165 http fetch GET 200 https://registry.npmjs.org/@testing-library/user-event/-/user-event-14.6.6.tgz 5687ms (cache miss)
+166 http fetch GET 200 https://registry.npmjs.org/typescript/-/typescript-7.0.2.tgz 5953ms (cache miss)
+167 http fetch GET 200 https://registry.npmjs.org/@xyflow/react/-/react-12.11.5.tgz 6395ms (cache miss)
+168 http fetch GET 200 https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz 6430ms (cache miss)
+169 http fetch GET 200 https://registry.npmjs.org/happy-dom/-/happy-dom-20.11.12.tgz 13634ms (cache miss)
+170 silly ADD node_modules/zustand
+171 silly ADD node_modules/ws
+172 silly ADD node_modules/why-is-node-running
+173 silly ADD node_modules/whatwg-mimetype
+174 silly ADD node_modules/vitest
+175 silly ADD node_modules/vite
+176 silly ADD node_modules/vite/node_modules/lightningcss-win32-x64-msvc
+177 silly ADD node_modules/vite/node_modules/lightningcss
+178 silly ADD node_modules/use-sync-external-store
+179 silly ADD node_modules/undici-types
+180 silly ADD node_modules/typescript
+181 silly ADD node_modules/tinyrainbow
+182 silly ADD node_modules/tinyglobby
+183 silly ADD node_modules/tinyexec
+184 silly ADD node_modules/tinybench
+185 silly ADD node_modules/tapable
+186 silly ADD node_modules/tailwindcss
+187 silly ADD node_modules/std-env
+188 silly ADD node_modules/stackback
+189 silly ADD node_modules/source-map-js
+190 silly ADD node_modules/siginfo
+191 silly ADD node_modules/scheduler
+192 silly ADD node_modules/rolldown
+193 silly ADD node_modules/react-is
+194 silly ADD node_modules/react-dom
+195 silly ADD node_modules/react
+196 silly ADD node_modules/pretty-format
+197 silly ADD node_modules/postcss
+198 silly ADD node_modules/picomatch
+199 silly ADD node_modules/picocolors
+200 silly ADD node_modules/pathe
+201 silly ADD node_modules/obug
+202 silly ADD node_modules/nanoid
+203 silly ADD node_modules/magic-string
+204 silly ADD node_modules/lz-string
+205 silly ADD node_modules/lodash
+206 silly ADD node_modules/lightningcss-win32-x64-msvc
+207 silly ADD node_modules/lightningcss
+208 silly ADD node_modules/js-yaml
+209 silly ADD node_modules/js-tokens
+210 silly ADD node_modules/jiti
+211 silly ADD node_modules/happy-dom
+212 silly ADD node_modules/graphlib
+213 silly ADD node_modules/graceful-fs
+214 silly ADD node_modules/fdir
+215 silly ADD node_modules/expect-type
+216 silly ADD node_modules/estree-walker
+217 silly ADD node_modules/es-module-lexer
+218 silly ADD node_modules/entities
+219 silly ADD node_modules/enhanced-resolve
+220 silly ADD node_modules/dom-accessibility-api
+221 silly ADD node_modules/detect-libc
+222 silly ADD node_modules/dequal
+223 silly ADD node_modules/dagre
+224 silly ADD node_modules/d3-zoom
+225 silly ADD node_modules/d3-transition
+226 silly ADD node_modules/d3-timer
+227 silly ADD node_modules/d3-selection
+228 silly ADD node_modules/d3-interpolate
+229 silly ADD node_modules/d3-ease
+230 silly ADD node_modules/d3-drag
+231 silly ADD node_modules/d3-dispatch
+232 silly ADD node_modules/d3-color
+233 silly ADD node_modules/csstype
+234 silly ADD node_modules/convert-source-map
+235 silly ADD node_modules/classcat
+236 silly ADD node_modules/chai
+237 silly ADD node_modules/buffer-image-size
+238 silly ADD node_modules/assertion-error
+239 silly ADD node_modules/aria-query
+240 silly ADD node_modules/argparse
+241 silly ADD node_modules/ansi-styles
+242 silly ADD node_modules/ansi-regex
+243 silly ADD node_modules/@xyflow/system
+244 silly ADD node_modules/@xyflow/react
+245 silly ADD node_modules/@xyflow/react/node_modules/zustand
+246 silly ADD node_modules/@vitest/utils
+247 silly ADD node_modules/@vitest/spy
+248 silly ADD node_modules/@vitest/snapshot
+249 silly ADD node_modules/@vitest/runner
+250 silly ADD node_modules/@vitest/pretty-format
+251 silly ADD node_modules/@vitest/mocker
+252 silly ADD node_modules/@vitest/expect
+253 silly ADD node_modules/@vitejs/plugin-react
+254 silly ADD node_modules/@typescript/typescript-win32-x64
+255 silly ADD node_modules/@types/ws
+256 silly ADD node_modules/@types/whatwg-mimetype
+257 silly ADD node_modules/@types/react-dom
+258 silly ADD node_modules/@types/react
+259 silly ADD node_modules/@types/node
+260 silly ADD node_modules/@types/estree
+261 silly ADD node_modules/@types/deep-eql
+262 silly ADD node_modules/@types/dagre
+263 silly ADD node_modules/@types/d3-zoom
+264 silly ADD node_modules/@types/d3-transition
+265 silly ADD node_modules/@types/d3-selection
+266 silly ADD node_modules/@types/d3-interpolate
+267 silly ADD node_modules/@types/d3-drag
+268 silly ADD node_modules/@types/d3-color
+269 silly ADD node_modules/@types/chai
+270 silly ADD node_modules/@types/aria-query
+271 silly ADD node_modules/@testing-library/user-event
+272 silly ADD node_modules/@testing-library/react
+273 silly ADD node_modules/@testing-library/dom
+274 silly ADD node_modules/@tailwindcss/vite
+275 silly ADD node_modules/@tailwindcss/oxide-win32-x64-msvc
+276 silly ADD node_modules/@tailwindcss/oxide
+277 silly ADD node_modules/@tailwindcss/node
+278 silly ADD node_modules/@standard-schema/spec
+279 silly ADD node_modules/@rolldown/pluginutils
+280 silly ADD node_modules/@rolldown/binding-win32-x64-msvc
+281 silly ADD node_modules/@oxc-project/types
+282 silly ADD node_modules/@jridgewell/trace-mapping
+283 silly ADD node_modules/@jridgewell/sourcemap-codec
+284 silly ADD node_modules/@jridgewell/resolve-uri
+285 silly ADD node_modules/@jridgewell/remapping
+286 silly ADD node_modules/@jridgewell/gen-mapping
+287 silly ADD node_modules/@babel/runtime
+288 silly ADD node_modules/@babel/helper-validator-identifier
+289 silly ADD node_modules/@babel/code-frame
+290 verbose cwd C:\Users\Gokulnath rao H\UPS
+291 verbose os Windows_NT 10.0.26300
+292 verbose node v24.20.0
+293 verbose npm  v11.19.0
+294 notice
+294 notice New major version of npm available! 11.19.0 -> 12.2.3
+294 notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+294 notice To update run: npm install -g npm@12.2.3
+294 notice  { force: true, Symbol(proc-log.meta): true }
+295 verbose exit 0
+296 info ok

@@ -1,0 +1,142 @@
+service: Auth Service
+type: API
+dependencies: []
+consumers:
+  - Customer Portal
+  - Admin Console
+
+---
+service: Customer Service
+type: API
+dependencies:
+  - Auth Service
+  - Customer DB
+consumers:
+  - Customer Portal
+  - Cart Service
+  - Order Service
+
+---
+service: Payment Service
+type: API
+dependencies:
+  - Auth Service
+  - Payment Gateway
+consumers:
+  - Order Service
+
+---
+service: Product Catalog Service
+type: API
+dependencies:
+  - Product DB
+consumers:
+  - Customer Portal
+  - Pricing Service
+  - Inventory Service
+
+---
+service: Pricing Service
+type: API
+dependencies:
+  - Product Catalog Service
+consumers:
+  - Cart Service
+  - Order Service
+
+---
+service: Inventory Service
+type: API
+dependencies:
+  - Product Catalog Service
+  - Product DB
+consumers:
+  - Cart Service
+  - Order Service
+
+---
+service: Cart Service
+type: API
+dependencies:
+  - Customer Service
+  - Inventory Service
+  - Pricing Service
+consumers:
+  - Customer Portal
+
+---
+service: Order Service
+type: API
+dependencies:
+  - Customer Service
+  - Inventory Service
+  - Pricing Service
+  - Payment Service
+consumers:
+  - Customer Portal
+  - Invoice Service
+
+---
+service: Invoice Service
+type: API
+dependencies:
+  - Order Service
+# TODO: `consumers` was cut off / illegible in the source photo of the hackathon
+# dataset doc. Left empty rather than guessed. Likely candidate based on the
+# component list is Operations Dashboard, but confirm against the real
+# hackathon-provided YAML files before relying on this for demo accuracy.
+consumers: []
+
+---
+service: Customer Portal
+type: Application
+# Derived from cross-referencing which services list "Customer Portal" as a consumer.
+dependencies:
+  - Auth Service
+  - Customer Service
+  - Order Service
+  - Product Catalog Service
+  - Cart Service
+consumers: []
+
+---
+service: Admin Console
+type: Application
+dependencies:
+  - Auth Service
+consumers: []
+
+---
+service: Operations Dashboard
+type: Application
+# TODO: no legible service in the source photo lists "Operations Dashboard" as
+# a consumer, so its upstream dependencies are unknown. Likely connects to
+# Invoice Service and/or a reporting-style component per the doc's narrative
+# text, but that text describes a different (illustrative) example scenario,
+# not this dataset's actual wiring. Left empty rather than guessed — confirm
+# against the real hackathon-provided files.
+dependencies: []
+consumers: []
+
+---
+service: Customer DB
+type: Database
+dependencies: []
+consumers:
+  - Customer Service
+
+---
+service: Product DB
+type: Database
+dependencies: []
+consumers:
+  - Product Catalog Service
+  - Inventory Service
+
+---
+service: Payment Gateway
+type: External System
+dependencies: []
+consumers:
+  - Payment Service
+

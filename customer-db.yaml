@@ -1,0 +1,5 @@
+service: Customer DB
+type: Database
+dependencies: []
+consumers:
+  - Customer Service

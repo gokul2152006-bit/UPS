@@ -1,0 +1,10 @@
+service: Operations Dashboard
+type: Application
+# TODO: no legible service in the source photo lists "Operations Dashboard" as
+# a consumer, so its upstream dependencies are unknown. Likely connects to
+# Invoice Service and/or a reporting-style component per the doc's narrative
+# text, but that text describes a different (illustrative) example scenario,
+# not this dataset's actual wiring. Left empty rather than guessed — confirm
+# against the real hackathon-provided files.
+dependencies: []
+consumers: []

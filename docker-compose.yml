@@ -1,0 +1,28 @@
+# Runs the frontend + Go backend together. Supabase Postgres is NOT
+# included here -- it's Anthropic^H^H^H your cloud-hosted Supabase
+# project; only its connection string (DATABASE_URL) is passed in via
+# backend/.env.
+#
+# Usage:
+#   cp backend/.env.example backend/.env   # then fill in DATABASE_URL
+#   docker compose up --build
+services:
+  backend:
+    build: ./backend
+    env_file:
+      - ./backend/.env
+    environment:
+      - PORT=8080
+      - ALLOWED_ORIGINS=http://localhost:5173
+    ports:
+      - "8080:8080"
+
+  frontend:
+    build:
+      context: .
+      args:
+        VITE_API_BASE_URL: /api
+    depends_on:
+      - backend
+    ports:
+      - "5173:80"

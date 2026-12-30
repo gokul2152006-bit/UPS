@@ -1,0 +1,5 @@
+service: Payment Gateway
+type: External System
+dependencies: []
+consumers:
+  - Payment Service

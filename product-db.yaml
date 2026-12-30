@@ -1,0 +1,6 @@
+service: Product DB
+type: Database
+dependencies: []
+consumers:
+  - Product Catalog Service
+  - Inventory Service
